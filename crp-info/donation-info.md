@@ -99,12 +99,13 @@
 
 **Camera Mode - €5**
 
-* This rank will give you access to the camera functions in Unturned!
+* You can enable freecam using /freecam
 * This will allow you to use Shift + F1-F4
 * Does not include admin building editor
 
 **Admin Building Editor - €15**
 
-* This rank will give you access to the /builder command!
+* You can enable freecam using /freecam
+* And use buildermode with /editor
 * This will allow you to use Shift + F1-F6
 * You can edit your own placed items or other player's items (through permission commands)
