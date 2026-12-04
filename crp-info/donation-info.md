@@ -108,4 +108,4 @@
 * You can enable freecam using /freecam
 * And use buildermode with /editor
 * This will allow you to use Shift + F1-F6
-* You can edit your own placed items or other player's items (through permission commands)
+* You can edit your own placed items or other player's items by doing `/buildaccess <grant|revoke> <name|Steam64>`
