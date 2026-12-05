@@ -16,6 +16,7 @@
 - `/rules` - Open the server rules page
 - `/mods` - Open the server mod list
 - `/ids` - Open the mod IDs list
+- `/commands` - Open the commands list page
 
 ## Loadouts
 
