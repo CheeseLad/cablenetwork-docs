@@ -248,6 +248,13 @@ def escape_md(text: str) -> str:
     return text.replace("|", "\\|").replace("\r", "").replace("\n", " ").strip()
 
 
+def heading_anchor(heading_text: str) -> str:
+    slug = heading_text.lower()
+    slug = re.sub(r"[^\w\s-]", "", slug)
+    slug = slug.replace(" ", "-")
+    return slug
+
+
 def scan_directory(base_dir: Path, exclude_types: set[str] | None = None) -> list[dict]:
     assets: list[dict] = []
     excluded = {t.lower() for t in (exclude_types or set())}
@@ -319,7 +326,18 @@ def write_markdown(
             "",
         ]
 
-    for t in sorted(by_type.keys(), key=type_sort_key):
+    sorted_types = sorted(by_type.keys(), key=type_sort_key)
+
+    if sorted_types:
+        lines.append("## Sections")
+        lines.append("")
+        for t in sorted_types:
+            items = by_type[t]
+            heading_text = f"{TYPE_LABELS.get(t, t.replace('_', ' '))} ({len(items)})"
+            lines.append(f"- [{heading_text}](#{heading_anchor(heading_text)})")
+        lines.append("")
+
+    for t in sorted_types:
         items = by_type[t]
         heading = TYPE_LABELS.get(t, t.replace("_", " "))
         lines.append(f"## {heading} ({len(items)})")
