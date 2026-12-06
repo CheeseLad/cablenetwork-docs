@@ -4,6 +4,11 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=2155617699>
 - **Total IDs:** 74
 
+## Sections
+
+- [Shirts (53)](#shirts-53)
+- [Pants (21)](#pants-21)
+
 ## Shirts (53)
 
 | ID | Name |

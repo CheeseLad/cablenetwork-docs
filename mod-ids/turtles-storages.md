@@ -4,6 +4,11 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3392401253>
 - **Total IDs:** 21
 
+## Sections
+
+- [Storage (20)](#storage-20)
+- [Supplies (1)](#supplies-1)
+
 ## Storage (20)
 
 | ID | Name |

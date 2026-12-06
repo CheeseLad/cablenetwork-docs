@@ -4,6 +4,19 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3364119515>
 - **Total IDs:** 179
 
+## Sections
+
+- [Vehicles (79)](#vehicles-79)
+- [Vehicle Paint Tools (9)](#vehicle-paint-tools-9)
+- [Guns (4)](#guns-4)
+- [Magazines (2)](#magazines-2)
+- [Melee Weapons (3)](#melee-weapons-3)
+- [Barricades (66)](#barricades-66)
+- [Traps (1)](#traps-1)
+- [Supplies (1)](#supplies-1)
+- [Effects (6)](#effects-6)
+- [Spawn Tables (8)](#spawn-tables-8)
+
 ## Vehicles (79)
 
 | ID | Name |

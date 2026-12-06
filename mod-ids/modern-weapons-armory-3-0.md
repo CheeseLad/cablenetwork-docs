@@ -4,6 +4,26 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=2847551833>
 - **Total IDs:** 2657
 
+## Sections
+
+- [Guns (1242)](#guns-1242)
+- [Magazines (500)](#magazines-500)
+- [Sights (370)](#sights-370)
+- [Barrels (291)](#barrels-291)
+- [Grips (46)](#grips-46)
+- [Tactical Attachments (15)](#tactical-attachments-15)
+- [Throwables (11)](#throwables-11)
+- [Hats (1)](#hats-1)
+- [Glasses (2)](#glasses-2)
+- [Shirts (2)](#shirts-2)
+- [Pants (2)](#pants-2)
+- [Storage (2)](#storage-2)
+- [Supplies (144)](#supplies-144)
+- [Animals (1)](#animals-1)
+- [Objects (Large) (1)](#objects-large-1)
+- [Effects (25)](#effects-25)
+- [Spawn Tables (2)](#spawn-tables-2)
+
 ## Guns (1242)
 
 | ID | Name |

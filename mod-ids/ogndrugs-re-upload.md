@@ -4,6 +4,15 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3823175498>
 - **Total IDs:** 20
 
+## Sections
+
+- [Food (2)](#food-2)
+- [Drinks & Water (6)](#drinks--water-6)
+- [Medical (2)](#medical-2)
+- [Farming & Seeds (2)](#farming--seeds-2)
+- [Barricades (2)](#barricades-2)
+- [Supplies (6)](#supplies-6)
+
 ## Food (2)
 
 | ID | Name |

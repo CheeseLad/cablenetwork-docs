@@ -4,6 +4,11 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3587307200>
 - **Total IDs:** 68
 
+## Sections
+
+- [Barricades (26)](#barricades-26)
+- [Storage (42)](#storage-42)
+
 ## Barricades (26)
 
 | ID | Name |

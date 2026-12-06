@@ -4,6 +4,13 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=2528363491>
 - **Total IDs:** 83
 
+## Sections
+
+- [Vehicles (73)](#vehicles-73)
+- [Guns (3)](#guns-3)
+- [Magazines (2)](#magazines-2)
+- [Spawn Tables (5)](#spawn-tables-5)
+
 ## Vehicles (73)
 
 | ID | Name |

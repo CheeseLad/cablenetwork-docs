@@ -4,6 +4,10 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=1889266126>
 - **Total IDs:** 4
 
+## Sections
+
+- [Backpacks (4)](#backpacks-4)
+
 ## Backpacks (4)
 
 | ID | Name |

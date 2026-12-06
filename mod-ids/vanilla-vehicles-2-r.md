@@ -4,6 +4,11 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=2365700338>
 - **Total IDs:** 1003
 
+## Sections
+
+- [Vehicles (992)](#vehicles-992)
+- [Spawn Tables (11)](#spawn-tables-11)
+
 ## Vehicles (992)
 
 | ID | Name |

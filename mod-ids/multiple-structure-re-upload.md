@@ -4,6 +4,19 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3829352782>
 - **Total IDs:** 354
 
+## Sections
+
+- [Melee Weapons (6)](#melee-weapons-6)
+- [Drinks & Water (36)](#drinks--water-36)
+- [Barricades (43)](#barricades-43)
+- [Storage (13)](#storage-13)
+- [Structures (200)](#structures-200)
+- [Generators (1)](#generators-1)
+- [Supplies (39)](#supplies-39)
+- [Fishing Rods (1)](#fishing-rods-1)
+- [Effects (7)](#effects-7)
+- [Spawn Tables (8)](#spawn-tables-8)
+
 ## Melee Weapons (6)
 
 | ID | Name |

@@ -4,6 +4,17 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3763565629>
 - **Total IDs:** 348
 
+## Sections
+
+- [Hats (61)](#hats-61)
+- [Masks (39)](#masks-39)
+- [Shirts (137)](#shirts-137)
+- [Pants (54)](#pants-54)
+- [Vests (27)](#vests-27)
+- [Backpacks (27)](#backpacks-27)
+- [Barricades (2)](#barricades-2)
+- [Storage (1)](#storage-1)
+
 ## Hats (61)
 
 | ID | Name |

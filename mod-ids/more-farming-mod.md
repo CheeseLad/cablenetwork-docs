@@ -4,6 +4,25 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=1232252658>
 - **Total IDs:** 667
 
+## Sections
+
+- [Guns (1)](#guns-1)
+- [Magazines (2)](#magazines-2)
+- [Melee Weapons (2)](#melee-weapons-2)
+- [Food (128)](#food-128)
+- [Drinks & Water (34)](#drinks--water-34)
+- [Medical (2)](#medical-2)
+- [Farming & Seeds (35)](#farming--seeds-35)
+- [Barricades (286)](#barricades-286)
+- [Storage (64)](#storage-64)
+- [Structures (6)](#structures-6)
+- [Generators (2)](#generators-2)
+- [Supplies (60)](#supplies-60)
+- [Fishing Rods (2)](#fishing-rods-2)
+- [Animals (4)](#animals-4)
+- [Effects (21)](#effects-21)
+- [Spawn Tables (18)](#spawn-tables-18)
+
 ## Guns (1)
 
 | ID | Name |

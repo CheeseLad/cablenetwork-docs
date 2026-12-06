@@ -4,6 +4,17 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=2261423341>
 - **Total IDs:** 42
 
+## Sections
+
+- [Guns (2)](#guns-2)
+- [Magazines (2)](#magazines-2)
+- [Melee Weapons (2)](#melee-weapons-2)
+- [Throwables (1)](#throwables-1)
+- [Glasses (1)](#glasses-1)
+- [Barricades (32)](#barricades-32)
+- [Traps (1)](#traps-1)
+- [Effects (1)](#effects-1)
+
 ## Guns (2)
 
 | ID | Name |

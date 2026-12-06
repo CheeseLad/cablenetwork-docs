@@ -4,6 +4,14 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3826186570>
 - **Total IDs:** 65
 
+## Sections
+
+- [Food (9)](#food-9)
+- [Drinks & Water (28)](#drinks--water-28)
+- [Farming & Seeds (24)](#farming--seeds-24)
+- [Storage (1)](#storage-1)
+- [Spawn Tables (3)](#spawn-tables-3)
+
 ## Food (9)
 
 | ID | Name |

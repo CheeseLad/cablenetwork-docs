@@ -4,6 +4,17 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=2069342497>
 - **Total IDs:** 57
 
+## Sections
+
+- [Vehicles (9)](#vehicles-9)
+- [Drinks & Water (3)](#drinks--water-3)
+- [Barricades (26)](#barricades-26)
+- [Storage (11)](#storage-11)
+- [Structures (3)](#structures-3)
+- [Traps (1)](#traps-1)
+- [Parachutes & Gliders (1)](#parachutes--gliders-1)
+- [Spawn Tables (3)](#spawn-tables-3)
+
 ## Vehicles (9)
 
 | ID | Name |

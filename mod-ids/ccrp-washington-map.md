@@ -4,6 +4,10 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3841165877>
 - **Total IDs:** 4
 
+## Sections
+
+- [Objects (Small) (4)](#objects-small-4)
+
 ## Objects (Small) (4)
 
 | ID | Name |

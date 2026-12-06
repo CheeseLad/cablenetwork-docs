@@ -4,6 +4,13 @@
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3567498057>
 - **Total IDs:** 34
 
+## Sections
+
+- [Vehicles (31)](#vehicles-31)
+- [Vehicle Paint Tools (1)](#vehicle-paint-tools-1)
+- [Guns (1)](#guns-1)
+- [Magazines (1)](#magazines-1)
+
 ## Vehicles (31)
 
 | ID | Name |
