@@ -1,5 +1,7 @@
 # Cable Creative Roleplay | Bypasses Information
 
+We use Tebex as our store provider, supporting a wide range of payment options. You can check out the store and buy ranks here: [https://cable-network.tebex.store](https://cable-network.tebex.store)
+
 ## Bypass limits
 
 * `MVP+` - 10 personal

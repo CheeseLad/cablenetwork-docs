@@ -50,11 +50,17 @@ All types of KOS are prohibited, different types of KOS can be, but are not limi
 
 * The maximum time to hold a hostage/kidnap someone is 25 minutes.  
     
-* Max robbing limit is 2.500 and the max ransom demand is 20.000  
+* Max robbing limit is `$2,500` and the max ransom demand is `$20,000`
     
 * We hand out **NITRP** (No intent to role-play) bans to those who have only joined to cause trouble and break rules. (Someone joining just to KOS everyone)
 
 * Police have to have proper evidence of any law-breaking in order to get a warrant (Photo/video, not using free cam). If they raid without a legit warrant then it is punishable as raiding.
+
+* You may only take a hostage for 20 minutes unless you are in an active hostage situation
+
+* You may only demand up to `$25,000` for a hostage
+
+* You are not allowed to build "traps" for police during roleplay scenes (Ex. kill tunnels)
 
 ## Basing Rules
 

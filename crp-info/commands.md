@@ -17,6 +17,8 @@
 - `/mods` - Open the server mod list
 - `/ids` - Open the mod IDs list
 - `/commands` - Open the commands list page
+- `/donate` - Open the donation store page
+- `/store` - Open the donation store page
 
 ## Loadouts
 

@@ -2,7 +2,7 @@
 
 *If you have any suggestions for this document, please let us know on Discord!*
 
-**The donation store is temporarly disabled, if you would like to donate, please contact the Server Owner, `cheese_lad` on [Discord](https://discord.gg/cable-network-702877615136178326)!**
+We use Tebex as our store provider, supporting a wide range of payment options. You can check out the store and buy ranks here: [https://cable-network.tebex.store](https://cable-network.tebex.store)
 
 ## Main Donator Ranks
 
