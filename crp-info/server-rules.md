@@ -6,6 +6,8 @@ As long as everyone is having fun, then whatever you are doing is likely to be f
 
 STAFF HAVE FINAL DISCRETION OF THE RULES. RULES MAY CHANGE AT ANY TIME.
 
+**Looking for the server laws? Check out the Seattle Lawbook [here!](https://docs.google.com/spreadsheets/d/1mrfxNHMeLbnpPRmSJrdmM0QfIC4VZQFabfraq714Jag/edit?usp=sharing)**
+
 ## KOS Rules
 
 All types of KOS are prohibited, different types of KOS can be, but are not limited to:
