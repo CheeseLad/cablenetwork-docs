@@ -1,7 +1,7 @@
-# CCRP Washington Map [2026]
+# CCRP Washington map 2.0
 
-- **Workshop ID:** `3841165877`
-- **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3841165877>
+- **Workshop ID:** `3852306395`
+- **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3852306395>
 - **Total IDs:** 4
 
 ## Sections

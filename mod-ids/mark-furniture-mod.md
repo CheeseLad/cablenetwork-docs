@@ -1,4 +1,4 @@
-# Furniture Mod
+# Mark Furniture Mod
 
 - **Workshop ID:** `3587307200`
 - **Workshop Link:** <https://steamcommunity.com/sharedfiles/filedetails/?id=3587307200>

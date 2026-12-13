@@ -10,7 +10,7 @@ On every run, this script:
 Usage:
     python utils/scan_mod_ids.py
     python utils/scan_mod_ids.py --collection 3815472176
-    python utils/scan_mod_ids.py --collection "https://steamcommunity.com/sharedfiles/filedetails/?id=3815472176" --clean
+    python utils/scan_mod_ids.py --collection "https://steamcommunity.com/sharedfiles/filedetails/?id=3815472176" --no-clean
 """
 
 from __future__ import annotations
@@ -464,8 +464,9 @@ def main() -> int:
     )
     parser.add_argument(
         "--clean",
-        action="store_true",
-        help="Remove .md files in the output directory that are not in the collection",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Remove .md files in the output directory that are not in the collection (default: True; use --no-clean to keep stale files)",
     )
     args = parser.parse_args()
 
@@ -478,21 +479,24 @@ def main() -> int:
 
     args.output.mkdir(parents=True, exist_ok=True)
     used_slugs: set[str] = set()
+    expected_files: set[Path] = set()
     written_files: set[Path] = set()
     total_ids = 0
 
     for mod in mods:
-        mod_dir = mod_dirs.get(mod["id"])
-        if not mod_dir:
-            continue
-
         slug = slugify_title(mod["title"], mod["id"])
         if slug in used_slugs:
             slug = f"{slug}-{mod['id']}"
         used_slugs.add(slug)
 
-        assets = scan_mod(mod_dir)
         out_path = args.output / f"{slug}.md"
+        expected_files.add(out_path.resolve())
+
+        mod_dir = mod_dirs.get(mod["id"])
+        if not mod_dir:
+            continue
+
+        assets = scan_mod(mod_dir)
         write_mod_markdown(out_path, mod, assets)
         written_files.add(out_path.resolve())
         total_ids += len(assets)
@@ -500,7 +504,7 @@ def main() -> int:
 
     if args.clean:
         for existing in args.output.glob("*.md"):
-            if existing.resolve() not in written_files:
+            if existing.resolve() not in expected_files:
                 existing.unlink()
                 print(f"  Removed stale doc: {existing.name}")
 
