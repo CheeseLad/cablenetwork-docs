@@ -6,6 +6,7 @@ On every run, this script:
 2. Bootstraps SteamCMD (if not already present) and downloads every mod in the collection.
 3. Scans every mod's Unturned .dat / English.dat files for asset IDs, types, and names.
 4. Writes one Markdown file per mod into the output directory (default: ../mod-ids).
+5. Updates the mod IDs index file (default: ../crp-info/mod-ids-list.md).
 
 Usage:
     python utils/scan_mod_ids.py
@@ -437,9 +438,29 @@ def write_mod_markdown(out_path: Path, mod: dict, assets: list[dict]) -> None:
     out_path.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8", newline="\n")
 
 
+def write_mod_list_markdown(index_path: Path, collection_id: str, mods: list[dict]) -> None:
+    lines = [
+        "# Cable Creative Roleplay | Mod IDs",
+        "",
+        "*If you have any suggestions for this document, please let us know on Discord!*",
+        "",
+        f"Browse item, vehicle, and object IDs for every mod in our [Steam Workshop Collection](https://steamcommunity.com/sharedfiles/filedetails/?id={collection_id}).",
+        "",
+        "| Mod | ID List |",
+        "| --- | --- |",
+    ]
+
+    for mod in sorted(mods, key=lambda m: (not m["title"][:1].isalnum(), m["title"].lower())):
+        lines.append(f"| {escape_md(mod['title'])} | [View IDs](/mod-ids/{mod['id']}) |")
+
+    index_path.parent.mkdir(parents=True, exist_ok=True)
+    index_path.write_text("\n".join(lines) + "\n", encoding="utf-8", newline="\n")
+
+
 def main() -> int:
     repo_root = Path(__file__).resolve().parent.parent
     default_out = repo_root / "mod-ids"
+    default_index = repo_root / "crp-info" / "mod-ids-list.md"
     default_steamcmd = Path(tempfile.gettempdir()) / "cablenetwork-steamcmd"
 
     parser = argparse.ArgumentParser(
@@ -467,6 +488,18 @@ def main() -> int:
         action=argparse.BooleanOptionalAction,
         default=True,
         help="Remove .md files in the output directory that are not in the collection (default: True; use --no-clean to keep stale files)",
+    )
+    parser.add_argument(
+        "--index",
+        type=Path,
+        default=default_index,
+        help=f"Mod IDs index Markdown file to update (default: {default_index})",
+    )
+    parser.add_argument(
+        "--update-index",
+        action=argparse.BooleanOptionalAction,
+        default=True,
+        help="Update the mod IDs index file with the current collection (default: True; use --no-update-index to skip)",
     )
     args = parser.parse_args()
 
@@ -507,6 +540,10 @@ def main() -> int:
             if existing.resolve() not in expected_files:
                 existing.unlink()
                 print(f"  Removed stale doc: {existing.name}")
+
+    if args.update_index:
+        write_mod_list_markdown(args.index, collection_id, mods)
+        print(f"Updated mod list index: {args.index}")
 
     print(f"\nDone! Generated {len(written_files)} files in {args.output} ({total_ids} total IDs).")
     return 0
