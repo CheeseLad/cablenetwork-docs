@@ -4,7 +4,7 @@
 
 Welcome to **Cable Creative Roleplay** (also known as **Cable Network**), available at [https://cablenetwork.online](https://cablenetwork.online) ("we," "us," or "our"). We are committed to respecting your privacy and being transparent about how information is handled when you visit our website and use our tools.
 
-This Privacy Policy explains what data is collected or processed when you use `cablenetwork.online` and its associated API (`cablenetwork-api.jakefarrell.ie`), how that data is used, what third-party services are involved, and what rights you have.
+This Privacy Policy explains what data is collected or processed when you use `cablenetwork.online` and its associated API, how that data is used, what third-party services are involved, and what rights you have.
 
 ---
 
@@ -21,7 +21,7 @@ This Privacy Policy explains what data is collected or processed when you use `c
 ## 2. Information We Collect and Process
 
 ### 2.1 Website Analytics (Self-Hosted Plausible Analytics)
-To understand general site traffic and improve the website, we use a self-hosted instance of **Plausible Analytics** (`pa.jakefarrell.ie`).
+To understand general site traffic and improve the website, we use a self-hosted instance of **Plausible Analytics**.
 
 - **What is measured:** Aggregated metrics such as page URLs visited, referring websites, browser type, operating system, device category, and broad geographic region (country).
 - **No cookies or persistent tracking:** Plausible does not use cookies, local storage, or cross-site/cross-device tracking.
@@ -29,7 +29,7 @@ To understand general site traffic and improve the website, we use a self-hosted
 - **Legal basis (GDPR):** Legitimate interest in understanding aggregated website usage and improving our services.
 
 ### 2.2 Server Logs, API Requests, and Rate Limiting
-When you browse our website or load dynamic data from our backend API (`cablenetwork-api.jakefarrell.ie`), standard technical data is processed automatically:
+When you browse our website or load dynamic data from our backend API, standard technical data is processed automatically:
 
 - **Web Server & Rate Limiting:** Our web server (Nginx) processes your IP address to enforce request rate limits and protect the website from abuse, spam, or denial-of-service attacks.
 - **Backend API Request Logs:** When the website fetches dynamic data (such as server status, economy item prices, workshop mods, leaderboard data, or global search queries via `/api/search`), our API logs the timestamp, a random request ID (`X-Request-Id`), HTTP method, requested URL path and query parameters (such as search terms), HTTP response status code, response time, and client IP address.
@@ -75,7 +75,7 @@ To deliver certain website features, your browser connects directly to the follo
 | **Valve / Steam CDN** | Serves player avatar images on the Economy Leaderboard and mod preview thumbnails on the Workshop Mods page. | [Valve Privacy Policy](https://store.steampowered.com/privacy_agreement/) |
 
 ### 4.2 Server-Side API Integrations
-Our backend API (`cablenetwork-api.jakefarrell.ie`) communicates server-to-server with the following services (your browser does **not** connect to them directly for these requests):
+Our backend API communicates server-to-server with the following services (your browser does **not** connect to them directly for these requests):
 
 - **Steam Web API (`api.steampowered.com`):** Fetches metadata for our server's Steam Workshop mod collection.
 - **Unturned-Servers.net API (`unturned-servers.net`):** Fetches live server status, player counts, uptime, and vote rank.

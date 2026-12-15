@@ -2,7 +2,7 @@
 
 **Last Updated:** December 15, 2026
 
-Welcome to **Cable Creative Roleplay** (also known as **Cable Network**), available at [https://cablenetwork.online](https://cablenetwork.online) ("we," "us," or "our"). By accessing or using our website, tools, or associated API (`cablenetwork-api.jakefarrell.ie`), you agree to be bound by these Terms of Service ("Terms"). If you do not agree with these Terms, please do not use the website.
+Welcome to **Cable Creative Roleplay** (also known as **Cable Network**), available at [https://cablenetwork.online](https://cablenetwork.online) ("we," "us," or "our"). By accessing or using our website, tools, or associated API, you agree to be bound by these Terms of Service ("Terms"). If you do not agree with these Terms, please do not use the website.
 
 ---
 
@@ -12,7 +12,7 @@ You may use `cablenetwork.online` and its built-in tools, including the Economy 
 
 When using our website or API, you agree **not** to:
 
-- Attempt to disrupt, overload, or launch denial-of-service (DDoS) attacks against the website, our API (`cablenetwork-api.jakefarrell.ie`), or our game server.
+- Attempt to disrupt, overload, or launch denial-of-service (DDoS) attacks against the website, our API, or our game server.
 - Circumvent rate limits, scrape the API aggressively, or use automated tools in a manner that degrades service availability for other users.
 - Attempt unauthorized access to our servers, databases, or infrastructure.
 - Misrepresent yourself as a Cable Creative Roleplay staff member or affiliate.
